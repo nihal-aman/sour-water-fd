@@ -1,0 +1,33 @@
+{
+  "source": "https://github.com/nogueira-ju/SWTU_FDD",
+  "commit": "587fc83a856e1100fe4e13da6e9ab8cab168bd2e",
+  "license": "CC0-1.0",
+  "splits": {
+    "train": {
+      "rows": 37519,
+      "feature_columns": 26,
+      "class_counts": {
+        "0": 22245,
+        "1": 3262,
+        "2": 5348,
+        "3": 1392,
+        "4": 1875,
+        "5": 2209,
+        "6": 1188
+      }
+    },
+    "test": {
+      "rows": 22525,
+      "feature_columns": 26,
+      "class_counts": {
+        "0": 14657,
+        "1": 2742,
+        "2": 2659,
+        "3": 663,
+        "4": 470,
+        "5": 719,
+        "6": 615
+      }
+    }
+  }
+}

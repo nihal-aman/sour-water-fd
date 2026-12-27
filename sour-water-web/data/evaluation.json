@@ -1,0 +1,260 @@
+{
+  "overall": {
+    "samples": 4930,
+    "coverage": 0.936714,
+    "statuses": {
+      "unscored": 312,
+      "within_baseline": 2417,
+      "watch": 126,
+      "alert": 2075
+    },
+    "normal_labeled_samples": 2754,
+    "nominal_normal_hours": 45.9,
+    "normal_alert_fraction": 0.007988,
+    "false_alert_events": 4,
+    "false_alert_events_per_24_normal_hours": 2.091503,
+    "detected_incidents": 38,
+    "fault_incidents": 38,
+    "incident_recall": 1.0,
+    "first_named_diagnosis_accuracy_known_incidents": 1.0,
+    "first_named_diagnosis_latency_seconds_median": 360.0,
+    "first_named_diagnosis_latency_seconds_max": 420.0,
+    "unknown_incidents_without_named_diagnosis": 6,
+    "detected_latency_seconds_median": 180.0,
+    "detected_latency_seconds_max": 300.0,
+    "faults": {
+      "feed_disturbance": {
+        "incidents": 8,
+        "detected": 8,
+        "correct_first_named_diagnosis": 8,
+        "incorrect_first_named_diagnosis": 0,
+        "abstained_at_detection": 8,
+        "no_named_diagnosis": 0
+      },
+      "hydraulic_restriction": {
+        "incidents": 8,
+        "detected": 8,
+        "correct_first_named_diagnosis": 8,
+        "incorrect_first_named_diagnosis": 0,
+        "abstained_at_detection": 8,
+        "no_named_diagnosis": 0
+      },
+      "overhead_temperature_excursion": {
+        "incidents": 8,
+        "detected": 8,
+        "correct_first_named_diagnosis": 8,
+        "incorrect_first_named_diagnosis": 0,
+        "abstained_at_detection": 8,
+        "no_named_diagnosis": 0
+      },
+      "reduced_heat_input": {
+        "incidents": 8,
+        "detected": 8,
+        "correct_first_named_diagnosis": 8,
+        "incorrect_first_named_diagnosis": 0,
+        "abstained_at_detection": 8,
+        "no_named_diagnosis": 0
+      },
+      "unknown": {
+        "incidents": 6,
+        "detected": 6,
+        "correct_first_named_diagnosis": 0,
+        "incorrect_first_named_diagnosis": 0,
+        "abstained_at_detection": 6,
+        "no_named_diagnosis": 6
+      }
+    },
+    "incident_confusion": {
+      "feed_disturbance": {
+        "feed_disturbance": 8
+      },
+      "hydraulic_restriction": {
+        "hydraulic_restriction": 8
+      },
+      "overhead_temperature_excursion": {
+        "overhead_temperature_excursion": 8
+      },
+      "reduced_heat_input": {
+        "reduced_heat_input": 8
+      },
+      "unknown": {
+        "unknown": 6
+      }
+    }
+  },
+  "by_unit_mode": {
+    "SWS-DEMO/standard": {
+      "samples": 2465,
+      "coverage": 0.936714,
+      "statuses": {
+        "unscored": 156,
+        "within_baseline": 1200,
+        "watch": 67,
+        "alert": 1042
+      },
+      "normal_labeled_samples": 1372,
+      "nominal_normal_hours": 22.866667,
+      "normal_alert_fraction": 0.005831,
+      "false_alert_events": 2,
+      "false_alert_events_per_24_normal_hours": 2.099125,
+      "detected_incidents": 19,
+      "fault_incidents": 19,
+      "incident_recall": 1.0,
+      "first_named_diagnosis_accuracy_known_incidents": 1.0,
+      "first_named_diagnosis_latency_seconds_median": 360.0,
+      "first_named_diagnosis_latency_seconds_max": 420.0,
+      "unknown_incidents_without_named_diagnosis": 3,
+      "detected_latency_seconds_median": 180.0,
+      "detected_latency_seconds_max": 240.0,
+      "faults": {
+        "feed_disturbance": {
+          "incidents": 4,
+          "detected": 4,
+          "correct_first_named_diagnosis": 4,
+          "incorrect_first_named_diagnosis": 0,
+          "abstained_at_detection": 4,
+          "no_named_diagnosis": 0
+        },
+        "hydraulic_restriction": {
+          "incidents": 4,
+          "detected": 4,
+          "correct_first_named_diagnosis": 4,
+          "incorrect_first_named_diagnosis": 0,
+          "abstained_at_detection": 4,
+          "no_named_diagnosis": 0
+        },
+        "overhead_temperature_excursion": {
+          "incidents": 4,
+          "detected": 4,
+          "correct_first_named_diagnosis": 4,
+          "incorrect_first_named_diagnosis": 0,
+          "abstained_at_detection": 4,
+          "no_named_diagnosis": 0
+        },
+        "reduced_heat_input": {
+          "incidents": 4,
+          "detected": 4,
+          "correct_first_named_diagnosis": 4,
+          "incorrect_first_named_diagnosis": 0,
+          "abstained_at_detection": 4,
+          "no_named_diagnosis": 0
+        },
+        "unknown": {
+          "incidents": 3,
+          "detected": 3,
+          "correct_first_named_diagnosis": 0,
+          "incorrect_first_named_diagnosis": 0,
+          "abstained_at_detection": 3,
+          "no_named_diagnosis": 3
+        }
+      },
+      "incident_confusion": {
+        "feed_disturbance": {
+          "feed_disturbance": 4
+        },
+        "hydraulic_restriction": {
+          "hydraulic_restriction": 4
+        },
+        "overhead_temperature_excursion": {
+          "overhead_temperature_excursion": 4
+        },
+        "reduced_heat_input": {
+          "reduced_heat_input": 4
+        },
+        "unknown": {
+          "unknown": 3
+        }
+      }
+    },
+    "SWS-DEMO/high_load": {
+      "samples": 2465,
+      "coverage": 0.936714,
+      "statuses": {
+        "unscored": 156,
+        "within_baseline": 1217,
+        "watch": 59,
+        "alert": 1033
+      },
+      "normal_labeled_samples": 1382,
+      "nominal_normal_hours": 23.033333,
+      "normal_alert_fraction": 0.01013,
+      "false_alert_events": 2,
+      "false_alert_events_per_24_normal_hours": 2.083936,
+      "detected_incidents": 19,
+      "fault_incidents": 19,
+      "incident_recall": 1.0,
+      "first_named_diagnosis_accuracy_known_incidents": 1.0,
+      "first_named_diagnosis_latency_seconds_median": 360.0,
+      "first_named_diagnosis_latency_seconds_max": 420.0,
+      "unknown_incidents_without_named_diagnosis": 3,
+      "detected_latency_seconds_median": 180.0,
+      "detected_latency_seconds_max": 300.0,
+      "faults": {
+        "feed_disturbance": {
+          "incidents": 4,
+          "detected": 4,
+          "correct_first_named_diagnosis": 4,
+          "incorrect_first_named_diagnosis": 0,
+          "abstained_at_detection": 4,
+          "no_named_diagnosis": 0
+        },
+        "hydraulic_restriction": {
+          "incidents": 4,
+          "detected": 4,
+          "correct_first_named_diagnosis": 4,
+          "incorrect_first_named_diagnosis": 0,
+          "abstained_at_detection": 4,
+          "no_named_diagnosis": 0
+        },
+        "overhead_temperature_excursion": {
+          "incidents": 4,
+          "detected": 4,
+          "correct_first_named_diagnosis": 4,
+          "incorrect_first_named_diagnosis": 0,
+          "abstained_at_detection": 4,
+          "no_named_diagnosis": 0
+        },
+        "reduced_heat_input": {
+          "incidents": 4,
+          "detected": 4,
+          "correct_first_named_diagnosis": 4,
+          "incorrect_first_named_diagnosis": 0,
+          "abstained_at_detection": 4,
+          "no_named_diagnosis": 0
+        },
+        "unknown": {
+          "incidents": 3,
+          "detected": 3,
+          "correct_first_named_diagnosis": 0,
+          "incorrect_first_named_diagnosis": 0,
+          "abstained_at_detection": 3,
+          "no_named_diagnosis": 3
+        }
+      },
+      "incident_confusion": {
+        "feed_disturbance": {
+          "feed_disturbance": 4
+        },
+        "hydraulic_restriction": {
+          "hydraulic_restriction": 4
+        },
+        "overhead_temperature_excursion": {
+          "overhead_temperature_excursion": 4
+        },
+        "reduced_heat_input": {
+          "reduced_heat_input": 4
+        },
+        "unknown": {
+          "unknown": 3
+        }
+      }
+    }
+  },
+  "acceptance": {
+    "status": "not_assessed",
+    "failures": [],
+    "scope": "Offline replay only. Independent engineering acceptance is separate."
+  },
+  "source": "synthetic",
+  "test_hash": "dbb3421c3fd98579610b7b14cac5c3052808a2f3bb759493f89fbaeedf3cce4d"
+}

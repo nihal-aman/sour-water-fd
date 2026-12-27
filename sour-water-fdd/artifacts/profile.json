@@ -1,0 +1,72 @@
+{
+  "name": "Synthetic sour-water stripper",
+  "tags": [
+    {
+      "name": "feed_flow",
+      "unit": "m3/h",
+      "minimum": null,
+      "maximum": null,
+      "flatline": 10
+    },
+    {
+      "name": "steam_flow",
+      "unit": "t/h",
+      "minimum": null,
+      "maximum": null,
+      "flatline": 10
+    },
+    {
+      "name": "column_pressure",
+      "unit": "kPa(g)",
+      "minimum": null,
+      "maximum": null,
+      "flatline": 10
+    },
+    {
+      "name": "column_dp",
+      "unit": "kPa",
+      "minimum": null,
+      "maximum": null,
+      "flatline": 10
+    },
+    {
+      "name": "bottom_temp",
+      "unit": "degC",
+      "minimum": null,
+      "maximum": null,
+      "flatline": 10
+    },
+    {
+      "name": "overhead_temp",
+      "unit": "degC",
+      "minimum": null,
+      "maximum": null,
+      "flatline": 10
+    },
+    {
+      "name": "bottom_level",
+      "unit": "%",
+      "minimum": null,
+      "maximum": null,
+      "flatline": 10
+    },
+    {
+      "name": "feed_temp",
+      "unit": "degC",
+      "minimum": null,
+      "maximum": null,
+      "flatline": 10
+    }
+  ],
+  "cadence_seconds": 60,
+  "cadence_tolerance_seconds": 5,
+  "window": 5,
+  "persistence": 3,
+  "recovery": 3,
+  "alpha": 0.015,
+  "shrinkage": 0.25,
+  "min_normal_windows": 200,
+  "min_normal_episodes": 3,
+  "diagnosis_margin": 0.12,
+  "min_fault_episodes": 2
+}

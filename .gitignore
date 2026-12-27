@@ -1,0 +1,11 @@
+.env*
+!.env.example
+.venv*/
+node_modules/
+__pycache__/
+.pytest_cache/
+.vercel/
+dist/
+site-data/
+site-artifacts/
+SWTU_FDD_standardized_*_data.txt

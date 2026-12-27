@@ -1,0 +1,9 @@
+.venv*/
+node_modules/
+__pycache__/
+.pytest_cache/
+site-data/
+site-artifacts/
+.env
+.DS_Store
+*.zip

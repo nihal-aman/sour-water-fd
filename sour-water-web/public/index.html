@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Sour Water Diagnostics</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <script defer src="/static/client.js"></script>
+  <script defer src="/static/upload.js"></script>
+</head>
+<body>
+  <header>
+    <a href="/" class="brand">Process Analytics</a>
+    <span>Sour Water Diagnostics</span>
+  </header>
+  <main>
+    <div class="intro">
+      <div>
+        <p class="eyebrow">SOUR WATER TREATMENT</p>
+        <h1>Fault Detection &amp; Diagnosis</h1>
+        <p>Replay a synthetic sour-water unit to inspect anomaly scores, fault hypotheses, and data quality.</p>
+      </div>
+      <div id="source" class="badge">Loading model</div>
+    </div>
+    <div class="toolbar">
+      <button id="demo" disabled>Replay synthetic example</button>
+      <label for="csv" id="uploadLabel" hidden>Telemetry CSV</label>
+      <input type="file" id="csv" accept=".csv,text/csv" hidden>
+      <button id="export" disabled>Export results</button>
+      <span id="info" role="status">Connecting to the scoring service…</span>
+    </div>
+    <p id="error" role="alert" hidden></p>
+    <section class="metrics" aria-label="Replay counts">
+      <div><span>Scored samples</span><strong id="scored">—</strong></div>
+      <div><span>Persistent alert samples</span><strong id="alerts">—</strong></div>
+      <div><span>Watch samples</span><strong id="watch">—</strong></div>
+      <div><span>Unscored samples</span><strong id="unscored">—</strong></div>
+    </section>
+    <section class="panel">
+      <div class="panel-heading">
+        <div><h2>Deviation from baseline</h2><p>Score divided by the threshold. A red mark shows a persistent alert.</p></div>
+        <label>Telemetry series<select id="group" disabled></select></label>
+      </div>
+      <canvas id="chart" aria-label="Normalized anomaly score over time" role="img"></canvas>
+      <div class="legend"><span class="score">Score</span><span class="threshold">Threshold of 1</span><span class="alert">Alert</span></div>
+    </section>
+    <section class="panel records">
+      <div class="panel-heading">
+        <div><h2>Replay results</h2><p>Select a row to review the measurements driving the result.</p></div>
+        <label>Show<select id="filter" disabled>
+          <option value="attention">Alerts, watches and unscored</option><option value="alert">Persistent alerts</option>
+          <option value="unscored">Unscored</option><option value="all">All samples</option>
+        </select></label>
+      </div>
+      <div class="records-layout">
+        <div>
+          <div class="scroll"><table>
+            <thead><tr><th>Time UTC</th><th>Status</th><th>Fault hypothesis</th><th>Score / threshold</th></tr></thead>
+            <tbody id="rows"><tr><td colspan="4">Replay an example or load telemetry to see results.</td></tr></tbody>
+          </table></div>
+          <div id="pages" class="pages" hidden>
+            <button id="previous" type="button">Previous</button><span id="pageCount"></span><button id="next" type="button">Next</button>
+          </div>
+        </div>
+        <aside id="detail"><h3>Measurement evidence</h3><p>Select a result to inspect it.</p></aside>
+      </div>
+    </section>
+    <section id="classifier" class="panel" hidden aria-labelledby="classifier-title">
+      <div class="panel-heading">
+        <div><h2 id="classifier-title">Analyze your CSV</h2><p>Use the 26 standardized SWTU simulation columns. Upload up to 1,000 data rows.</p></div>
+        <a href="/api/v1/classify/sample" download="swtu-sample.csv">Download sample CSV</a>
+      </div>
+      <p id="classifier-benchmark"></p>
+      <form id="classifier-form" class="toolbar">
+        <label for="standardized-file">SWTU readings</label>
+        <input id="standardized-file" type="file" accept=".csv,text/csv" required>
+        <button id="classifier-run" type="submit" disabled>Analyze uploaded CSV</button>
+      </form>
+      <p id="classifier-status" role="status" aria-live="polite"></p>
+      <div id="classifier-output" hidden>
+        <p>Model scores reflect agreement across trees. Use this simulation classifier for evaluation.</p>
+        <div class="scroll"><table>
+          <thead><tr><th>Data row</th><th>Predicted class</th><th>Model score</th><th>Other candidates</th></tr></thead>
+          <tbody id="classifier-results"></tbody>
+        </table></div>
+        <div class="pages"><button id="classifier-back" type="button">Previous predictions</button>
+          <span id="classifier-page"></span><button id="classifier-next" type="button">Next predictions</button>
+          <button id="classifier-export" type="button">Export predictions</button></div>
+      </div>
+    </section>
+    <details class="panel">
+      <summary>Model coverage and validation</summary>
+      <div id="model"></div>
+      <div id="evaluation"></div>
+    </details>
+    <footer>Engineering review aid. Follow site procedures and independent protection systems for operational decisions.</footer>
+  </main>
+</body>
+</html>

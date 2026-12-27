@@ -1,0 +1,9 @@
+*
+!requirements.txt
+!*.py
+!static/
+!static/**
+!artifacts/
+!artifacts/model.json
+!artifacts/demo.csv
+!artifacts/evaluation.json
