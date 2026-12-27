@@ -3,9 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#111b2c">
+  <meta name="theme-color" content="#171329">
   <title>Sour Water Diagnostics</title>
   <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/console.css">
   <script defer src="/static/client.js"></script>
   <script defer src="/static/upload.js"></script>
 </head>
@@ -22,17 +23,21 @@
     </div>
   </header>
   <main id="overview" class="shell">
-    <div class="hero grid items-center gap-8 lg:grid-cols-2 motion-safe:animate-in motion-safe:fade-in motion-safe:duration-500">
+    <div class="hero grid items-center motion-safe:animate-in motion-safe:fade-in motion-safe:duration-500">
       <div class="hero-content">
         <p class="eyebrow">Sour water treatment unit</p>
-        <h1>Fault detection<br>and diagnosis</h1>
+        <h1>Fault detection <span>&amp; diagnosis</span></h1>
         <p>Analyze a CSV of unit readings or replay a simulated run to inspect deviations and measurement evidence.</p>
+        <a class="hero-action" href="#classifier">Analyze a CSV <span aria-hidden="true">↘</span></a>
       </div>
-      <figure class="process" aria-label="Simplified process flow from sour water feed through the stripper to treated water and acid gas">
-        <div class="feed">Sour water feed</div>
-        <div class="vessel"><span>Stripper</span></div>
-        <div class="gas">Acid gas</div>
-        <div class="water">Treated water</div>
+      <figure class="console" aria-labelledby="process-title">
+        <figcaption id="process-title"><span class="console-light" aria-hidden="true"></span> Stripper process flow</figcaption>
+        <div class="process">
+          <div class="feed">Sour water feed</div>
+          <div class="vessel"><span>Stripper</span></div>
+          <div class="gas">Acid gas</div>
+          <div class="water">Treated water</div>
+        </div>
       </figure>
     </div>
     <section id="classifier" class="panel motion-safe:animate-in motion-safe:fade-in motion-safe:slide-in-from-bottom-2 motion-safe:duration-300" hidden aria-labelledby="classifier-title">
